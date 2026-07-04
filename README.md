@@ -1,13 +1,11 @@
 # Haskell Learning
 
-Personal Haskell learning notes, Haskell MOOC course material, and exercise
-solutions in progress.
+Personal Haskell learning notes and exercise solutions in progress.
 
 This repository is based on the University of Helsinki Haskell MOOC:
 
 - Course page: https://haskell.mooc.fi/
 - Original repository: https://github.com/moocfi/haskell-mooc
-- Offline course material: `part1.html` and `part2.html`
 
 ## Contents
 
@@ -16,7 +14,6 @@ This repository is based on the University of Helsinki Haskell MOOC:
 - `exercises/Set1.hs` through `exercises/Set16b.hs`: Haskell MOOC exercise files with learning progress and selected solutions.
 - `exercises/*Test.hs`, `exercises/Mooc/`, and Stack/Cabal config files needed to run the tests.
 - `exercises/Gold.hs`: a small standalone practice example.
-- `img/`, `part1.html`, `part2.html`, and `style.css`: course assets and offline material.
 
 ## Run
 
