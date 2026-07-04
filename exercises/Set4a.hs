@@ -109,7 +109,7 @@ longest xs = maximumBy compareLists xs
             |length a > length b = GT
             |head a > head b = LT
             |head a < head b = GT
-            |otherwise = EQ 
+            |otherwise = EQ
 
 ------------------------------------------------------------------------------
 -- Ex 6: Implement the function incrementKey, that takes a list of
@@ -164,7 +164,7 @@ average xs = sum xs / fromIntegral (length xs)
 --     ==> "Lisa"
 
 winner :: Map.Map String Int -> String -> String -> String
-winner scores player1 player2 = 
+winner scores player1 player2 =
     if score1 >= score2 then player1 else player2
     where
         score1 = Map.findWithDefault 0 player1 scores
@@ -240,4 +240,4 @@ swap i j arr = arr // [(i, arr ! j), (j, arr ! i)]
 -- Hint: check out Data.Array.indices or Data.Array.assocs
 
 maxIndex :: (Ix i, Ord a) => Array i a -> i
-maxIndex arr =fst $ maximumBy (comparing snd) (assocs arr) 
+maxIndex arr =fst $ maximumBy (comparing snd) (assocs arr)

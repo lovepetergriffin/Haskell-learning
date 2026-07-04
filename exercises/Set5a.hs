@@ -137,11 +137,9 @@ data Student = Freshman | NthYear Int | Graduated
 study :: Student -> Student
 study Freshman = (NthYear 1)
 study Graduated = Graduated
-study (NthYear n)  
+study (NthYear n)
   |n == 7 = Graduated
   |otherwise = NthYear (n+1)
-
-study Graduated = Graduated
 
 ------------------------------------------------------------------------------
 -- Ex 7: define a datatype UpDown that represents a counter that can

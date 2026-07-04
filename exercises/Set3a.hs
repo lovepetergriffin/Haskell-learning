@@ -15,8 +15,8 @@ module Set3a where
 --另外，可以通过反引号`将一个普通二元函数变成一个中缀运算符。例如，`elem` 是一个普通函数，可以通过反引号变成一个中缀运算符：`elem`。
 
 --3. .和$
---. 函数组用于函数组合，例如 (f . g) x = f (g x)，它将两个函数组合成一个新函数。
---$ 改变函数应用的优先级，例如 f $ g x 等价于 f (g x)，它允许我们省略括号，使代码更简洁。
+-- . 函数组用于函数组合，例如 (f . g) x = f (g x)，它将两个函数组合成一个新函数。
+-- $ 改变函数应用的优先级，例如 f $ g x 等价于 f (g x)，它允许我们省略括号，使代码更简洁。
 
 import Mooc.Todo
 
@@ -204,7 +204,7 @@ bomb x = Right (x-1)
 -- Hint! This is a great use for list comprehensions
 
 joinToLength :: Int -> [String] -> [String]
-joinToLength n strings = [x ++ y | x <- strings, y <- strings, length(x ++ y) == n] 
+joinToLength n strings = [x ++ y | x <- strings, y <- strings, length(x ++ y) == n]
 
 ------------------------------------------------------------------------------
 -- Ex 10: implement the operator +|+ that returns a list with the first

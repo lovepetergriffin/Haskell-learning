@@ -67,7 +67,7 @@ import Mooc.Todo
 --   buildList 7 0 3 ==> [3]
 
 buildList :: Int -> Int -> Int -> [Int]
-buildList start count end = if count <= 0 then [end] 
+buildList start count end = if count <= 0 then [end]
                             else start : buildList start (count-1) end
 
 ------------------------------------------------------------------------------
@@ -80,11 +80,11 @@ buildList start count end = if count <= 0 then [end]
 sums :: Int -> [Int]
 sums i = sumsHelper 1 0
   where
-    sumsHelper n acc = 
+    sumsHelper n acc =
         if n > i then []
         else
             let newAcc = acc + n in newAcc : sumsHelper (n+1) newAcc
-        
+
 
 ------------------------------------------------------------------------------
 -- Ex 3: define a function mylast that returns the last value of the
@@ -118,12 +118,12 @@ mylast def xs = case xs of
 --   indexDefault ["a","b","c"] (-1) "d" ==> "d"
 
 indexDefault :: [a] -> Int -> a -> a
-indexDefault xs i def 
+indexDefault xs i def
     | i < 0 = def
     |otherwise = case xs of
         [] -> def
         (x:rest) -> if i == 0 then x else indexDefault rest (i-1) def
-    
+
 ------------------------------------------------------------------------------
 -- Ex 5: define a function that checks if the given list is in
 -- increasing order.

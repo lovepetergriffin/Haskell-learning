@@ -27,7 +27,7 @@ instance Eq Country where
 instance Ord Country where
   compare Finland Finland = EQ
   compare Finland _ = LT
-  
+
   compare Norway Norway = EQ
   compare Norway Switzerland = LT
   compare Norway Finland = GT
